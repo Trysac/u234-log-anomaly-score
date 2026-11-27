@@ -1,7 +1,6 @@
 # log-anomaly-score
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-log-anomaly-score)](https://pypi.org/project/trysac-log-anomaly-score/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-log-anomaly-score)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u234-log-anomaly-score/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u234-log-anomaly-score/actions/workflows/ci.yml)
 
 Score anomalies in per-bucket log counts with robust z-scores over a trailing window: median and MAD baselines, spikes, drops, new keys and bounded JSON state
@@ -12,8 +11,10 @@ A log pattern that suddenly appears 40 times a minute, or an expected heartbeat 
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-log-anomaly-score
+pip install "git+https://github.com/Trysac/u234-log-anomaly-score"
 ```
 
 Requires Python 3.10 or newer. The distribution name is `trysac-log-anomaly-score`; the import name is `log_anomaly_score`.
